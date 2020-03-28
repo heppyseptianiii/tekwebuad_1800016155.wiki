@@ -24,7 +24,7 @@ dan pada pertemuan sebelumnya kita telah melalkukan instalasi nodejs maka syarat
  9. Lalu kita buka chrome atau browser yang kamu miliki dan ketikan localhost:4200
 
 ![](https://user-images.githubusercontent.com/62324524/77499709-0e7fa580-6e10-11ea-8a5a-e8057be8476d.PNG)
-# berhasil yaay
+# berhasil yaaay
 
 ***
 ***
